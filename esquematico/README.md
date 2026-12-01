@@ -1,0 +1,1 @@
+Esquemático del circuito.
