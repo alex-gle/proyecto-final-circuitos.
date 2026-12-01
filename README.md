@@ -1,9 +1,9 @@
 # proyecto-final-circuitos.
 
 **Integrantes:**
--Brisa Nayeli Camacho
--Marely Estefanya Esparza
--Oswaldo Alejandro González
+- Brisa Nayeli Camacho
+- Marely Estefanya Esparza
+- Oswaldo Alejandro González
 
 **Materia:** Circuitos Electrónicos y Programación Estructurada.
 **Profesor:** José Alberto Aguirre León.
@@ -30,6 +30,6 @@ Dispensador de comida remoto con Esp32 y Telegram.
 3. Compilar y subir al ESP32.
 
 ## Enlaces videos subidos a YouTube
-https://youtube.com/shorts/juexpdjKHZA?si=Vq7yRvYFhHz0-Y1K
-https://youtube.com/shorts/6WmnM7oP0iU?si=qSFyQVkQyII1477u
-https://youtu.be/vgEmsZy0Oyk?si=UGvWor0fqyRJKoFo
+- https://youtube.com/shorts/juexpdjKHZA?si=Vq7yRvYFhHz0-Y1K
+- https://youtube.com/shorts/6WmnM7oP0iU?si=qSFyQVkQyII1477u
+- https://youtu.be/vgEmsZy0Oyk?si=UGvWor0fqyRJKoFo
